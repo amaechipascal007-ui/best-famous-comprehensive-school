@@ -1,0 +1,634 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#1556a8">
+
+<title>Best Famous Comprehensive School</title>
+
+<style>
+:root {
+  --blue: #1556a8;
+  --dark-blue: #0b3470;
+  --light-blue: #eaf3ff;
+  --white: #ffffff;
+  --text: #26364b;
+  --muted: #64748b;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: var(--text);
+  background: var(--white);
+  line-height: 1.6;
+}
+
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+header {
+  background: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  box-shadow: 0 2px 15px rgba(0,0,0,.08);
+}
+
+.navbar {
+  max-width: 1200px;
+  margin: auto;
+  padding: 12px 5%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.logo {
+  width: 53px;
+  height: 53px;
+  border: 3px solid var(--blue);
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  color: var(--blue);
+  font-size: 31px;
+  font-weight: bold;
+}
+
+.brand h2 {
+  font-size: 17px;
+  color: var(--blue);
+  line-height: 1.2;
+}
+
+.brand small {
+  color: var(--muted);
+  font-size: 11px;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  list-style: none;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+.nav-links a:hover {
+  color: var(--blue);
+}
+
+.nav-btn, .primary-btn {
+  background: var(--blue);
+  color: white;
+  padding: 12px 20px;
+  border-radius: 6px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.menu-toggle {
+  display: none;
+  background: none;
+  border: none;
+  font-size: 28px;
+  color: var(--blue);
+}
+
+.hero {
+  min-height: 570px;
+  background:
+    linear-gradient(90deg, rgba(5,35,80,.91), rgba(10,55,110,.60)),
+    url("https://images.unsplash.com/photo-1509062522246-3755977927d7?w=1600");
+  background-size: cover;
+  background-position: center;
+  display: flex;
+  align-items: center;
+  color: white;
+  padding: 80px 8%;
+}
+
+.hero-content {
+  max-width: 680px;
+}
+
+.hero-tag {
+  background: rgba(255,255,255,.15);
+  padding: 9px 16px;
+  border-radius: 30px;
+  display: inline-block;
+  margin-bottom: 20px;
+  font-size: 13px;
+}
+
+.hero h1 {
+  font-size: clamp(36px, 6vw, 62px);
+  line-height: 1.12;
+  margin-bottom: 20px;
+}
+
+.hero h1 span {
+  color: #9dc8ff;
+}
+
+.hero p {
+  font-size: 17px;
+  margin-bottom: 30px;
+  max-width: 560px;
+  color: #e5efff;
+}
+
+.secondary-btn {
+  display: inline-block;
+  padding: 12px 20px;
+  border: 1px solid white;
+  border-radius: 6px;
+  margin-left: 10px;
+  font-weight: bold;
+}
+
+.section {
+  padding: 75px 7%;
+}
+
+.section-heading {
+  text-align: center;
+  margin-bottom: 42px;
+}
+
+.section-heading small {
+  color: var(--blue);
+  font-weight: bold;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.section-heading h2 {
+  font-size: 34px;
+  color: var(--dark-blue);
+  margin-top: 8px;
+}
+
+.section-heading p {
+  color: var(--muted);
+  margin-top: 10px;
+}
+
+.about-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 45px;
+  align-items: center;
+  max-width: 1150px;
+  margin: auto;
+}
+
+.about-image img {
+  width: 100%;
+  border-radius: 12px;
+  min-height: 300px;
+  object-fit: cover;
+}
+
+.about-text h2 {
+  color: var(--dark-blue);
+  font-size: 32px;
+  margin-bottom: 15px;
+}
+
+.about-text p {
+  color: var(--muted);
+  margin-bottom: 16px;
+}
+
+.stats {
+  background: var(--blue);
+  color: white;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  text-align: center;
+  padding: 35px 7%;
+  gap: 20px;
+}
+
+.stats h2 {
+  font-size: 32px;
+}
+
+.stats p {
+  font-size: 14px;
+}
+
+.academics {
+  background: #f5f9ff;
+}
+
+.cards {
+  max-width: 1150px;
+  margin: auto;
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 28px;
+  box-shadow: 0 5px 22px rgba(0,0,0,.06);
+  transition: .3s;
+}
+
+.card:hover {
+  transform: translateY(-6px);
+}
+
+.card-icon {
+  font-size: 35px;
+  margin-bottom: 15px;
+}
+
+.card h3 {
+  color: var(--dark-blue);
+  margin-bottom: 10px;
+}
+
+.card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+.admission {
+  background: linear-gradient(120deg, var(--dark-blue), var(--blue));
+  text-align: center;
+  color: white;
+}
+
+.admission h2 {
+  font-size: 34px;
+  margin-bottom: 12px;
+}
+
+.admission p {
+  max-width: 650px;
+  margin: 0 auto 25px;
+  color: #e5efff;
+}
+
+.white-btn {
+  background: white;
+  color: var(--blue);
+  padding: 13px 25px;
+  border-radius: 6px;
+  font-weight: bold;
+  display: inline-block;
+}
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 25px;
+  max-width: 1100px;
+  margin: auto;
+}
+
+.contact-card {
+  background: var(--light-blue);
+  padding: 25px;
+  text-align: center;
+  border-radius: 10px;
+}
+
+.contact-card h3 {
+  color: var(--dark-blue);
+  margin-bottom: 8px;
+}
+
+.contact-card p {
+  color: var(--muted);
+  font-size: 14px;
+}
+
+footer {
+  background: #092d60;
+  color: white;
+  padding: 40px 7%;
+  text-align: center;
+}
+
+footer p {
+  color: #d6e6ff;
+  font-size: 14px;
+  margin-top: 8px;
+}
+
+footer .motto {
+  font-weight: bold;
+  letter-spacing: 2px;
+  margin-top: 12px;
+}
+
+.whatsapp {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  background: #20b968;
+  color: white;
+  padding: 13px 18px;
+  border-radius: 30px;
+  font-weight: bold;
+  box-shadow: 0 4px 15px rgba(0,0,0,.2);
+  z-index: 90;
+}
+
+@media(max-width: 850px) {
+  .menu-toggle {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    position: absolute;
+    top: 77px;
+    left: 0;
+    width: 100%;
+    background: white;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 25px 7%;
+    gap: 18px;
+    box-shadow: 0 8px 15px rgba(0,0,0,.08);
+  }
+
+  .nav-links.active {
+    display: flex;
+  }
+
+  .about-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .cards {
+    grid-template-columns: 1fr;
+  }
+
+  .contact-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .hero {
+    min-height: 520px;
+    padding: 65px 7%;
+  }
+}
+
+@media(max-width: 500px) {
+  .brand h2 {
+    font-size: 13px;
+  }
+
+  .logo {
+    width: 45px;
+    height: 45px;
+  }
+
+  .secondary-btn {
+    margin: 12px 0 0;
+  }
+
+  .stats h2 {
+    font-size: 23px;
+  }
+
+  .section-heading h2 {
+    font-size: 27px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+  <nav class="navbar">
+    <a href="#home" class="brand">
+      <div class="logo">★</div>
+      <div>
+        <h2>BEST FAMOUS</h2>
+        <small>COMPREHENSIVE SCHOOL</small>
+      </div>
+    </a>
+
+    <button class="menu-toggle" onclick="toggleMenu()">☰</button>
+
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" onclick="closeMenu()">Home</a></li>
+      <li><a href="#about" onclick="closeMenu()">About</a></li>
+      <li><a href="#academics" onclick="closeMenu()">Academics</a></li>
+      <li><a href="#admissions" onclick="closeMenu()">Admissions</a></li>
+      <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+      <li><a href="#admissions" class="nav-btn" onclick="closeMenu()">Apply Now</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+
+<section class="hero" id="home">
+  <div class="hero-content">
+    <span class="hero-tag">WELCOME TO BEST FAMOUS</span>
+
+    <h1>Building Bright Minds for a <span>Better Future.</span></h1>
+
+    <p>
+      Welcome to Best Famous Comprehensive School,
+      where learning, character development and academic
+      excellence come together.
+    </p>
+
+    <a href="#admissions" class="primary-btn">Explore Admissions</a>
+    <a href="#about" class="secondary-btn">Discover Our School</a>
+  </div>
+</section>
+
+<section class="section" id="about">
+  <div class="about-grid">
+
+    <div class="about-image">
+      <img
+        src="https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=900"
+        alt="Students learning in a classroom">
+    </div>
+
+    <div class="about-text">
+      <h2>Welcome to Best Famous Comprehensive School</h2>
+
+      <p>
+        We are committed to providing a supportive learning
+        environment where students can develop their
+        knowledge, talents and character.
+      </p>
+
+      <p>
+        Our goal is to encourage curiosity, discipline,
+        creativity and a lifelong love of learning.
+      </p>
+
+      <p><strong>Our Motto: Wisdom and Integrity.</strong></p>
+
+      <a href="#academics" class="primary-btn">Learn More</a>
+    </div>
+
+  </div>
+</section>
+
+<section class="stats">
+  <div>
+    <h2>Excellence</h2>
+    <p>Our educational goal</p>
+  </div>
+  <div>
+    <h2>Integrity</h2>
+    <p>Our guiding principle</p>
+  </div>
+  <div>
+    <h2>Wisdom</h2>
+    <p>Our school motto</p>
+  </div>
+</section>
+
+<section class="section academics" id="academics">
+
+  <div class="section-heading">
+    <small>What We Offer</small>
+    <h2>Our Academic Programmes</h2>
+    <p>Learning opportunities designed to support every student's development.</p>
+  </div>
+
+  <div class="cards">
+
+    <div class="card">
+      <div class="card-icon">📚</div>
+      <h3>Nursery Education</h3>
+      <p>
+        A welcoming foundation for early learning,
+        discovery and development.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🎓</div>
+      <h3>Primary Education</h3>
+      <p>
+        Building strong foundations in literacy,
+        numeracy and essential life skills.
+      </p>
+    </div>
+
+    <div class="card">
+      <div class="card-icon">🏫</div>
+      <h3>Secondary Education</h3>
+      <p>
+        Supporting academic growth, critical thinking
+        and preparation for future opportunities.
+      </p>
+    </div>
+
+  </div>
+</section>
+
+<section class="section admission" id="admissions">
+
+  <h2>Admissions Are Welcome!</h2>
+
+  <p>
+    Give your child the opportunity to learn,
+    grow and build a brighter future.
+    Contact our school to enquire about admission.
+  </p>
+
+  <a href="#contact" class="white-btn">Enquire About Admission</a>
+
+</section>
+
+<section class="section" id="contact">
+
+  <div class="section-heading">
+    <small>Get In Touch</small>
+    <h2>Contact Our School</h2>
+    <p>We would be happy to hear from you.</p>
+  </div>
+
+  <div class="contact-grid">
+
+    <div class="contact-card">
+      <h3>📍 Address</h3>
+      <p>School address to be added</p>
+    </div>
+
+    <div class="contact-card">
+      <h3>📞 Phone</h3>
+      <p>School telephone number to be added</p>
+    </div>
+
+    <div class="contact-card">
+      <h3>✉️ Email</h3>
+      <p>School email address to be added</p>
+    </div>
+
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="logo" style="margin:auto; background:white;">★</div>
+
+  <h2>BEST FAMOUS COMPREHENSIVE SCHOOL</h2>
+
+  <p class="motto">WISDOM AND INTEGRITY</p>
+
+  <p>© <span id="year"></span> Best Famous Comprehensive School. All Rights Reserved.</p>
+</footer>
+
+<!-- Replace the example number with the school's WhatsApp number -->
+<a class="whatsapp"
+   href="https://wa.me/2340000000000"
+   target="_blank"
+   rel="noopener">
+  WhatsApp Us
+</a>
+
+<script>
+function toggleMenu() {
+  document.getElementById("navLinks").classList.toggle("active");
+}
+
+function closeMenu() {
+  document.getElementById("navLinks").classList.remove("active");
+}
+
+document.getElementById("year").textContent =
+  new Date().getFullYear();
+</script>
+
+</body>
+</html>
